@@ -13,6 +13,6 @@ Gat því miður ekki mætt í þennan tíma en
 ### Tími 1
 * í byrjun tengdum við raspberry pi-ið gegnum SSH og skrifuðum inn kóðan sem var gefið okkur með verkefninu. Breyttum board í BSM og skiftum pinna 8 fyrir pinna 2. 
 * Tengdum síðan inn brauðbrettið og rasberry pi-ið einsog gert var á myndini með 100ohm resistor.
-* linkur af videoi ""
+* linkur af videoi "https://www.youtube.com/watch?v=tN-ssZEhsN4"
 
 
