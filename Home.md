@@ -14,5 +14,8 @@ Gat því miður ekki mætt í þennan tíma en
 * í byrjun tengdum við raspberry pi-ið gegnum SSH og skrifuðum inn kóðan sem var gefið okkur með verkefninu. Breyttum board í BSM og skiftum pinna 8 fyrir pinna 2. 
 * Tengdum síðan inn brauðbrettið og rasberry pi-ið einsog gert var á myndini með 100ohm resistor.
 * linkur af videoi "https://www.youtube.com/watch?v=tN-ssZEhsN4"
+### Tími 2
+* Við gerðum svipað verkefni og í tíma 1 nema við létum hreyfiskynjara stjórna ljósinu.
+*Vídeo linkur af verkefninu. "https://youtu.be/qMeQubO7Meg"
 
 
