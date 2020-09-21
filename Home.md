@@ -32,3 +32,5 @@ Gat því miður ekki mætt í þennan tíma en
 * T.d ef að ég væri með róbot sem eldar mat með fastan kóða inní sér og er að streyma í beinni á netið mun ég nota raspberry myndavélina á róbottin sem eldar mat og streyma vídeoinu á netið. Þá vinna arduino og raspberry pi saman til að búa til matreiðsluþátt. 
 
 ## 3.2 Serial tenging með usb, Arduino til RPi
+### Láttu Arduino senda strenginn “Hello from Arduino” til Raspberry Pi. Raspberry Pi við móttöku prentar út strenginn og lætur LED blikka.
+* Video linkur af verkefninu settu upp og í notkun "https://youtu.be/j_3m787YE2M"
