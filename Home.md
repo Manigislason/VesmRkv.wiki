@@ -20,7 +20,7 @@ Gat því miður ekki mætt í þennan tíma en
 *Vídeo linkur af verkefninu. "https://youtu.be/qMeQubO7Meg"
 
 # Verkefni 3 Vesm
-##3.1 Arduino og Raspberry Pi 
+## 3.1 Arduino og Raspberry Pi 
 ### Munirinn á raspberry pi og arudiono
 * Arduino og raspberry pi eru 2 vinsælustu tækin notuð af stúdentum á brautum eins og tölvubraut. 
 
