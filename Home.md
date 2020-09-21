@@ -14,8 +14,16 @@ Gat því miður ekki mætt í þennan tíma en
 * í byrjun tengdum við raspberry pi-ið gegnum SSH og skrifuðum inn kóðan sem var gefið okkur með verkefninu. Breyttum board í BSM og skiftum pinna 8 fyrir pinna 2. 
 * Tengdum síðan inn brauðbrettið og rasberry pi-ið einsog gert var á myndini með 100ohm resistor.
 * linkur af videoi "https://www.youtube.com/watch?v=tN-ssZEhsN4"
+
 ### Tími 2
 * Við gerðum svipað verkefni og í tíma 1 nema við létum hreyfiskynjara stjórna ljósinu.
 *Vídeo linkur af verkefninu. "https://youtu.be/qMeQubO7Meg"
 
+# Verkefni 3 Vesm
 
+### Munirinn á raspberry pi og arudiono
+* Arduino og raspberry pi eru 2 vinsælustu tækin notuð af stúdentum á brautum eins og tölvubraut. 
+
+*Arduino er örstýringa móðurborð. Örstýring er einföld tölva sem getur keyrt eitt forrit í einu, aftur og aftur. það er mjög auðvelt í notkun. Þau eru sjálfstæð flís. þær geta almennt verið notaðar með mjög litlum stuðningsumhverfi. Skynjara og annan vélbúnað er hægt að stjórna beint í gegnum inntak eða úttak. Þeir keyra ekki stýrikerfi. Frekar stíga þeir í gegnum kóðann sem þeim er gefinn.
+
+*Raspberry pi er almenn tölva, venjulega með Linux stýrikerfi, og getu til að keyra mörg forrit. það er flóknara að nota en Arduino. Rasberrypi hefur margar mismunandi flísar, þar á meðal örgjörva til að búa til hagnýta tölvu. Til að stjórna inn- eða úttakstöngunum fyrir skynjara, mótora osfrv. verður þú að skrifa kóða á það sem stýrir neðri stigs hugbúnaðinum.
