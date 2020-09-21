@@ -34,3 +34,8 @@ Gat því miður ekki mætt í þennan tíma en
 ## 3.2 Serial tenging með usb, Arduino til RPi
 ### Láttu Arduino senda strenginn “Hello from Arduino” til Raspberry Pi. Raspberry Pi við móttöku prentar út strenginn og lætur LED blikka.
 * Video linkur af verkefninu settu upp og í notkun "https://youtu.be/j_3m787YE2M"
+
+## 3.3 Serial tenging með usb, RPi til Arduino
+### Ég fylgdi tutorialinu sem var gefið með verkefninu "Connect Your Raspberry Pi and Arduino Uno!"
+* Skrifaði og keyrði Arduino kóðann í Arduino IDE í Raspberry Pi.
+*
