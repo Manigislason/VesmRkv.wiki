@@ -19,7 +19,7 @@ Gat því miður ekki mætt í þennan tíma en
 * Við gerðum svipað verkefni og í tíma 1 nema við létum hreyfiskynjara stjórna ljósinu.
 *Vídeo linkur af verkefninu. "https://youtu.be/qMeQubO7Meg"
 
-# Verkefni 3 Vesm
+# Verkefni 3 VESM (20%)
 ## 3.1 Arduino og Raspberry Pi 
 ### Munirinn á raspberry pi og arudiono
 * Arduino og raspberry pi eru 2 vinsælustu tækin notuð af stúdentum á brautum eins og tölvubraut. 
