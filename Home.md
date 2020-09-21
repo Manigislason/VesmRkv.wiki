@@ -1,9 +1,9 @@
 # Verkefni 1 VESM (10%)
 ### Tími 1
-* 1. í verkefni 1 kynnti ég mér raspberry pi.
-* 2. síðan setti ég stýrikerfið inná SD kortið svo raspberry pi-ið virki. þetta gerði ég ekki remotely heldur gegnum skjá, lyklaborð og mús
-* 3. Setti síðan raspberry pi-ið upp í Tölvuni og setti deafult stillingar upp Country, Language, Timezone osfrv.
-* 4. Tengdi rspi við netið í skólanum
+* í verkefni 1 kynnti ég mér raspberry pi.
+* síðan setti ég stýrikerfið inná SD kortið svo raspberry pi-ið virki. þetta gerði ég ekki remotely heldur gegnum skjá, lyklaborð og mús
+* Setti síðan raspberry pi-ið upp í Tölvuni og setti deafult stillingar upp Country, Language, Timezone osfrv.
+* Tengdi rspi við netið í skólanum
 ### Tími 2
 Gat því miður ekki mætt í þennan tíma en
 * las yfir `https://github.com/GunnarThorunnarson/VESM2CU/wiki/A%C3%B0-tengjast-Raspberry-Pi` og kynnti mér hvernig ég skrifa Halló heimur í strenginn.
