@@ -43,6 +43,10 @@ Gat því miður ekki mætt í þennan tíma en
 * Video linkur af verkefninu settu upp og í notkun "https://youtu.be/j_3m787YE2M"
 
 ## 3.3 Serial tenging, RPi til Arduino (2%)
+* Ég fylgdi og las yfir upplýsinganar sem ég fann í ": Connect Your Raspberry Pi and Arduino Uno!"
+* Ég skrifaði Arduino kóðann niður Arduino IDE í raspberry pi eins og beðið var um.
+* passaði að nota "str.encode()"  til að breyta Unicode streng í bytes.
+* Video linkur ""
 
 ## 3.4 Bluetooth tenging, RPi til snjallsíma (2%)
 
