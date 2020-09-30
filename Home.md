@@ -41,7 +41,7 @@ Gat því miður ekki mætt í þennan tíma en
 
 ## 3.3 Serial tenging, RPi til Arduino (2%)
 ### Ég fylgdi tutorialinu sem var gefið með verkefninu "Connect Your Raspberry Pi and Arduino Uno!"
-* Skrifaði og keyrði Arduino kóðann í Arduino IDE í Raspberry Pi. lét raspberry pi prenta út strenginn "hello arduino" og lætur led blikka. video linkur "https://youtu.be/j_3m787YE2M"
+* Skrifaði og keyrði Arduino kóðann í Arduino IDE og breytti honum aðeins í Raspberry Pi.Ég lét raspberry pi prenta út strenginn "hello arduino" og lætur led ljósin á arduinoinu blikka. hér er video linkur af verkefninu. "https://youtu.be/j_3m787YE2M"
 
 ## 3.4 Bluetooth tenging, RPi til snjallsíma (2%)
 
