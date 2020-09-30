@@ -24,7 +24,7 @@ Gat því miður ekki mætt í þennan tíma en
 ### PIR og Pi Camera (4%)
 
 # Verkefni 3 VESM (20%)
-## 3.1 Arduino og Raspberry Pi 
+## 3.1. Arduino og Raspberry Pi (1%) 
 ### Munirinn á raspberry pi og arudiono
 * Arduino og raspberry pi eru 2 vinsælustu tækin notuð af stúdentum á brautum eins og tölvubraut. 
 
@@ -35,11 +35,22 @@ Gat því miður ekki mætt í þennan tíma en
 ### Hvenær og afhverju getur það verið gagnlegt að tengja Arduino og Raspberry Pi saman?
 * T.d ef að ég væri með róbot sem eldar mat með fastan kóða inní sér og er að streyma í beinni á netið mun ég nota raspberry myndavélina á róbottin sem eldar mat og streyma vídeoinu á netið. Þá vinna arduino og raspberry pi saman til að búa til matreiðsluþátt. 
 
-## 3.2 Serial tenging með usb, Arduino til RPi
+## 3.2 Serial tenging, Arduino til RPi (2%)
 ### Láttu Arduino senda strenginn “Hello from Arduino” til Raspberry Pi. Raspberry Pi við móttöku prentar út strenginn og lætur LED blikka.
 * Video linkur af verkefninu settu upp og í notkun "https://youtu.be/j_3m787YE2M"
 
-## 3.3 Serial tenging með usb, RPi til Arduino
+## 3.3 Serial tenging, RPi til Arduino (2%)
 ### Ég fylgdi tutorialinu sem var gefið með verkefninu "Connect Your Raspberry Pi and Arduino Uno!"
-* Skrifaði og keyrði Arduino kóðann í Arduino IDE í Raspberry Pi.
-*
+* Skrifaði og keyrði Arduino kóðann í Arduino IDE í Raspberry Pi. lét raspberry pi prenta út strenginn "hello arduino" og lætur led blikka. video linkur "https://youtu.be/j_3m787YE2M"
+
+## 3.4 Bluetooth tenging, RPi til snjallsíma (2%)
+
+## 3.5 Bluetooth tenging, RPi til snjallsíma og LED (2%)
+
+## 3.6 Bluetooth tenging, RPi til snjallsíma og Myndavél (2%)
+
+## 3.7 Bluetooth og Serial tenging (3%)
+
+## 3.8 SPI (1%)
+
+## 3.9 Þráðlaus samskipti tveggja Arduino Uno með notkun nRF24L01. (2%)
