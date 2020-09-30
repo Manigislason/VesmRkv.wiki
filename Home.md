@@ -19,6 +19,10 @@ Gat því miður ekki mætt í þennan tíma en
 * Við gerðum svipað verkefni og í tíma 1 nema við létum hreyfiskynjara stjórna ljósinu.
 *Vídeo linkur af verkefninu. "https://youtu.be/qMeQubO7Meg"
 
+### Pi NoIR V2 Camera (2%)
+### Pi NoIR V2 Camera (2%)
+### PIR og Pi Camera (4%)
+
 # Verkefni 3 VESM (20%)
 ## 3.1 Arduino og Raspberry Pi 
 ### Munirinn á raspberry pi og arudiono
