@@ -10,12 +10,12 @@ Gat því miður ekki mætt í þennan tíma en
 * í greinini sem ég las fyrir ofan las ég líka um hvernig maður tengir raspberrypi við tölvuna gegnum VNC og horfði einnig á youtube video um VNC connection sérstaklega og tel mig vera hæfan í að gera það núna.
 
 # Verkefni 2 VESM (15%)
-### Tími 1
-* í byrjun tengdum við raspberry pi-ið gegnum SSH og skrifuðum inn kóðan sem var gefið okkur með verkefninu. Breyttum board í BSM og skiftum pinna 8 fyrir pinna 2. 
-* Tengdum síðan inn brauðbrettið og rasberry pi-ið einsog gert var á myndini með 100ohm resistor.
+### Blikkandi ljós og GPIO (3%)
+* í byrjun tengdum við raspberry pi-ið gegnum SSH og skrifuðum inn kóðan sem var gefið okkur með verkefninu. Breyttum board í BSM og skiftum pinna 8 fyrir pinna 2.
+* Tengdum síðan inn brauðbrettið og rasberry pi-ið einsog gert var á myndini með 100ohm resistor til að láta ljós blikka.
 * linkur af videoi "https://www.youtube.com/watch?v=tN-ssZEhsN4"
 
-### Tími 2
+### PIR hreyfiskynjarinn (4%)
 * Við gerðum svipað verkefni og í tíma 1 nema við létum hreyfiskynjara stjórna ljósinu.
 *Vídeo linkur af verkefninu. "https://youtu.be/qMeQubO7Meg"
 
